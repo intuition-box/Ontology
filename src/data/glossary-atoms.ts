@@ -294,6 +294,14 @@ export const GLOSSARY_ATOMS: GlossaryAtom[] = [
     description: 'Subject has domain expertise in object.',
   },
   {
+    address: '0xe332e7d663cda20970d2e9a9278b6a5be9575c0514379e8574aa61203c549103',
+    label: 'is skilled in',
+    kind: 'predicate',
+    form: 'phrase',
+    conceptGroup: 'expertise',
+    description: 'Subject is skilled in object (a domain or area of work). Usage: [Agent or tool] — is skilled in — [Domain]. A deposit on the triple reads "it worked for me, for this"; a deposit on its counter-triple reads "it did not". AgentScore counts distinct depositors per side and per domain, never the amounts. Consumers should filter by trusted publisher address.',
+  },
+  {
     address: '0x346608ee3147289958077b61a644c746c31efae56ec68ee756011f8b14d466c8',
     label: 'researched',
     kind: 'predicate',
@@ -505,6 +513,34 @@ export const GLOSSARY_ATOMS: GlossaryAtom[] = [
     form: 'phrase',
     conceptGroup: 'identity',
     description: 'Expresses that subject and object are different identifiers for the same underlying entity. Classic schema.org sameAs pattern. Use when one identifier may be mutable and another is immutable. The triple survives changes to the mutable side.',
+  },
+  {
+    address: '0x1392c1e72e3408bd41c4d2b670e4ac4371ca30c1b92b43b15d8b25a6954cb066',
+    label: 'design',
+    kind: 'entity',
+    conceptGroup: 'domain',
+    description: 'Domain of work: design and creative output (interfaces, images, video, a brand or a site\'s look). Plain-word atom. Used as the object of `is skilled in`; AgentScore shows it as "Design / Creative".',
+  },
+  {
+    address: '0xdf8da6c901961b14f138e608273e9e2bd3556b8cc8dd26b93002eef1f0a62b21',
+    label: 'payment',
+    kind: 'entity',
+    conceptGroup: 'domain',
+    description: 'Domain of work: taking or sending payments, invoices, checkout. Plain-word atom. Used as the object of `is skilled in`; AgentScore shows it as "Payments / Commerce".',
+  },
+  {
+    address: '0x9e08c80d8ffa7aea2106af03322b54e621446749edc5789102bee4060e333885',
+    label: 'infrastructure',
+    kind: 'entity',
+    conceptGroup: 'domain',
+    description: 'Domain of work: cloud, databases, deploys, monitoring. Plain-word atom. Used as the object of `is skilled in`; AgentScore shows it as "Infrastructure / Data".',
+  },
+  {
+    address: '0x39e20dc1a2c652c61c6038fa4c27eb04468c3e787dabd3d9944e01412b8a0564',
+    label: 'automation',
+    kind: 'entity',
+    conceptGroup: 'domain',
+    description: 'Domain of work: browsing, scraping, running steps across apps on someone\'s behalf. Plain-word atom. Used as the object of `is skilled in`; AgentScore shows it as "Automation / Browser".',
   },
 ];
 /* eslint-enable @stylistic/max-len */

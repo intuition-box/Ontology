@@ -294,6 +294,14 @@ export const GLOSSARY_ATOMS: GlossaryAtom[] = [
     description: 'Subject has domain expertise in object.',
   },
   {
+    address: '0xe332e7d663cda20970d2e9a9278b6a5be9575c0514379e8574aa61203c549103',
+    label: 'is skilled in',
+    kind: 'predicate',
+    form: 'phrase',
+    conceptGroup: 'expertise',
+    description: 'Subject is skilled in object (a domain or area of work). Usage: [Agent or tool] — is skilled in — [Domain]. A deposit on the triple reads "it worked for me, for this"; a deposit on its counter-triple reads "it did not". AgentScore counts distinct depositors per side and per domain, never the amounts. Consumers should filter by trusted publisher address.',
+  },
+  {
     address: '0x346608ee3147289958077b61a644c746c31efae56ec68ee756011f8b14d466c8',
     label: 'researched',
     kind: 'predicate',
@@ -505,6 +513,34 @@ export const GLOSSARY_ATOMS: GlossaryAtom[] = [
     form: 'phrase',
     conceptGroup: 'identity',
     description: 'Expresses that subject and object are different identifiers for the same underlying entity. Classic schema.org sameAs pattern. Use when one identifier may be mutable and another is immutable. The triple survives changes to the mutable side.',
+  },
+  {
+    address: '0xcc410ee9d5a56970576ea55cb5b57427335e0dd4533bcced96dac1355c0af258',
+    label: 'Design / Creative',
+    kind: 'entity',
+    conceptGroup: 'domain',
+    description: 'A category for visual and interface design, image, video and audio generation, branding, and creative tools. Pinned Thing document. Used as the object of `is skilled in`.',
+  },
+  {
+    address: '0x529d4af3e9a9c78572ef1cd509ed21e10e5cb9c6cbf90e4c3f2ef66542d36300',
+    label: 'Payments / Commerce',
+    kind: 'entity',
+    conceptGroup: 'domain',
+    description: 'A category for payments, checkout, invoicing and billing, online stores, and commerce between people and agents. Pinned Thing document. Used as the object of `is skilled in`.',
+  },
+  {
+    address: '0x56e67ff52fe7f93f4c87ff6f1fa31d07f2c3f2c1bf5fb694c106224e33741ead',
+    label: 'Infrastructure / Data',
+    kind: 'entity',
+    conceptGroup: 'domain',
+    description: 'A category for cloud hosting, deployment, databases, data pipelines and storage, and monitoring systems. Pinned Thing document. Used as the object of `is skilled in`.',
+  },
+  {
+    address: '0xc7fd91390891924d22710a7ee13e54732e308bd248478a9134cd3dbcafff636b',
+    label: 'Automation / Browser',
+    kind: 'entity',
+    conceptGroup: 'domain',
+    description: 'A category for browser automation, web scraping and testing, and workflows that run steps across apps. Pinned Thing document. Used as the object of `is skilled in`.',
   },
 ];
 /* eslint-enable @stylistic/max-len */
